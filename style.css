@@ -1,0 +1,1171 @@
+/* the whole page */
+*
+{
+    margin:0px;
+    padding:0px;
+    box-sizing: border-box;
+    font-family: arial;
+}
+
+/* making the scrolling smoother */
+html
+{
+    scroll-behavior: smooth;
+}
+
+/* the background color */
+body 
+{
+    background: linear-gradient(to right, #2B2B2B, #808080);
+    overflow-x: hidden;
+}
+
+/* the navigation section with logo and menu within it */
+#navigation
+{
+    display: flex;
+    padding: 15px 40px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* logo container on the left side */
+#logo
+{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* the image of the logo */
+#logo img
+{
+    width: 100px;
+    height: auto;
+}
+
+/* the title of the website next to the logo*/
+#logo h1 
+{
+    font-size: 50px;
+    color: white;
+    margin: 0;
+    font-family: BebasNeue-Regular;
+}
+
+/* the menu being more on the right side */
+#nav-menu ul
+{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    gap: 30px;
+    display: flex;
+}
+
+/* the links style */
+#nav-menu a
+{
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    font-family: Ramabhadra-Regular;
+    font-size: 30px;
+    text-shadow: 0 0 10px #ed9201;
+    transition: 0.3s;
+}
+
+/* hover effect for text */
+#nav-menu a:hover
+{
+    color: #ed9201;
+    text-shadow: 0 0 10px black;
+}
+
+/* The last li to become a CTA */
+#nav-menu li:last-child a
+{
+    background-color: #ed9201;
+    color: white;
+    padding: 5px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* the hover state makes red button */
+#nav-menu li:last-child a:hover
+{
+    background-color: #970304;
+    text-shadow: 0 0 10px #2B2B2B;
+}
+
+/* the banner section */
+#banner
+{
+    position: relative;
+    width: 100%;
+    display: flex;
+    height: 90vh;
+    align-items: center;
+    justify-content: flex-end;
+    overflow: hidden;
+    padding: 0 80px;
+}
+
+/* background image */
+#banner-container
+{
+    position: absolute;
+    inset: 0;
+}
+
+/* the banner image part */
+#banner-container img:first-child
+{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(70%);
+}
+
+/* the burger image part */
+#banner-container img:last-child
+{
+    width: 900px;
+    left: 25%;
+    height: auto;
+    position: absolute;
+    bottom: 1;
+    transform: translate(-50%);
+}
+
+/* the right side part with the headtitle and button under it*/
+#banner h2, .button-1
+{
+    position: relative;
+}
+
+/* moves text to the right side */
+#banner
+{
+    flex-direction: row;
+}
+
+#banner h2
+{
+    color: white;
+    font-size: 50px;
+    text-align: center;
+    max-width: 600px;
+    font-family: Ramabhadra-Regular;
+    text-shadow: 0 0 20px black;
+    transform: translate(50%);
+}
+
+/* the button under headtitle */
+.button-1
+{
+    display: inline-block;
+    margin-top: 350px;
+    text-align: center;
+    transition: 0.3s;
+    font-size: 40px;
+    font-weight: bold;
+    border-radius: 40px;
+    text-decoration: none;
+    color: white;
+    background: #ed9201;
+    padding: 15px 40px;
+    transform: translate(-50%);
+    transition: 0.3s;
+
+}
+
+/* hover effect on button*/
+.button-1:hover
+{
+        background-color: #970304;
+    text-shadow: 0 0 10px #2B2B2B;
+}
+
+/* aliging the button under text */
+#banner
+{
+    flex-direction: row;
+}
+
+#banner h2, #banner .button-1
+{
+    display: block;
+}
+
+/* the home section */
+#home-section
+{
+    width: 100%;
+    margin-top: 150px;
+    justify-content: center;
+    display: flex;
+}
+
+/* the box part of the container */
+#welcome-container
+{
+    max-width: 1200px;
+    width: 80%;
+    display: flex;
+    overflow: hidden;
+    border-radius: 20px;
+    background-color: white;
+    max-height: 600px;
+}
+
+/* the container with headtitle and paragraph to make it one column*/
+#welcome-text
+{
+    padding: 40px;
+    width: 50%;
+    display: flex;
+    color: #970304;
+    justify-content: center;
+    flex-direction: column;
+}
+
+/* the headtitle above the paragraph */
+#welcome-text h2
+{
+    font-size: 40px;
+    margin-bottom: 20px;
+    font-family: Ramabhadra-Regular;
+}
+
+/* the paragraph under the headtitle */
+#welcome-text p
+{
+    font-size: 18px;
+    line-height: 1.6;
+    text-align: center;
+    color: #3a3a3a;
+}
+
+/* the color of the first letter in paragraph is red */
+#welcome-text p::first-letter
+{
+    color: #970304;
+}
+
+/* the right side which is the image container*/
+#restaurant-image
+{
+    width: 50%;
+}
+
+/* the restaurant image */
+#restaurant-image img
+{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* the menu section */
+#menu-section
+{
+    padding: 40px 0;
+    text-align: center;
+    margin-top: 150px;
+}
+
+/* the headtitle before the boxs */
+#menu-section h1
+{
+    color: white;
+    margin-bottom: 30px;
+    letter-spacing: 2px;
+    font-family: Ramabhadra-Regular;
+    font-size: 40px;
+}
+
+.menu-container
+{
+    width: 80%;
+    display: flex;
+    gap: 30px;
+    margin: auto;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* the box where food will be shown */
+.box
+{
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+    text-align: center;
+    width: 30%;
+}
+
+/* the image in the box */
+.box img 
+{
+    width: 200px;
+    transition: 0.3s;
+}
+
+/* the hover effect where the image gets bigger when hovered on */
+.box img:hover
+{
+    transform: scale(1.05);
+}
+
+/* the headtitle/name of the food */
+.box h2
+{
+    color: #970304;
+    font-size: 18px;
+    margin: 15px 0 5px;
+}
+
+/* the price */
+.price
+{
+    color: #970304;
+    margin-bottom: 10px;
+}
+
+/* the details of the ingredients */
+details
+{
+    font-size: 12px;
+    cursor: pointer;
+    overflow: hidden;
+}
+
+/* the 'show ingredients' text */
+summary
+{
+    list-style: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* to remove the arrow from the details */
+summary::-webkit-details-marker
+{
+    display: none;
+}
+
+/* the ingreidents within the details once clicked */
+details p
+{
+    margin-top: 10px;
+    font-size: 13px;
+}
+
+/* the fries section where both fries are going to next to each other */
+.box:nth-child(4), .box:nth-child(5)
+{
+    width: 40%;
+}
+
+/* the drinks section that will be both beside each other */
+.box:nth-child(6), .box:nth-child(7)
+{
+    width: 40%;
+}
+
+
+/* the about section */
+#about-section
+{
+    width: 100%;
+    margin-top: 150px;
+    justify-content: center;
+    display: flex;
+}
+
+/* the box part of the container */
+#about-container
+{
+    max-width: 1200px;
+    width: 80%;
+    border-radius: 20px;
+    background-color: white;
+    margin: auto;
+    padding: 40px;
+}
+
+/* the paragraph under headtitle */
+#about-text p
+{
+    line-height: 1.6;
+    color: #3a3a3a;
+    column-rule: 2px dotted #970304;
+    column-gap: 40px;
+    column-count: 2;
+}
+
+/* the headtitle above the paragraph */
+#about-text h2
+{
+    font-size: 40px;
+    margin-bottom: 20px;
+    font-family: Ramabhadra-Regular;
+    color: #970304;
+    text-align: center;
+}
+
+
+
+/* the media section */
+#media-section
+{
+    margin-top: 150px;
+    text-align: center;
+}
+
+/* the container that contains videos and audios and texts */
+.media-container
+{
+    max-width: 1200px;
+    width: 80%;
+    border-radius: 20px;
+    padding: 40px;
+    margin: auto;
+    background-color: white;
+    display: flex;
+    gap: 25px;
+    align-items: center;
+    flex-direction: column;
+}
+
+/* the headtitle above the media */
+#media-section h2
+{
+    color: white;
+    font-size: 40px;
+    margin-bottom: 30px;
+    font-family: Ramabhadra-Regular;
+}
+
+/*both of the videos next to each other and centered*/
+.video 
+{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 100px;
+}
+
+/* the design of the video */
+#media-section video
+{
+    border-radius: 15px;
+    width: 450px;
+    height: auto;
+    object-fit: cover;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* the audio */
+.audio-box
+{
+    background: white;
+    border-radius: 50px;
+    padding: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    max-width: 600px;
+}
+
+/* making the audio bigger */
+.audio-box audio
+{
+    width: 500px;
+}
+
+/* the headtitle above the audio */
+.media-container h3
+{
+    margin-top: 25px;
+    font-family: Ramabhadra-Regular;
+    color: #970304;
+    font-size: 35px;
+}
+
+
+
+
+/* the quiz section */
+#quiz-section
+{
+    margin-top: 150px;
+    display: flex;
+    justify-content: center;
+}
+
+/* the container that contains the whole quiz, button, and progress */
+.quiz-container
+{
+    width: 80%;
+    max-width: 1200px;
+    background-color: white;
+    border-radius: 20px;
+    padding: 40px;
+    text-align: center;
+}
+
+/* the headtitle before the quiz */
+.quiz-container h2
+{
+    font-family: Ramabhadra-Regular;
+    color: #970304;
+    font-size: 40px;
+    margin-bottom: 30px;
+}
+
+/* the question box */
+.question
+{
+    text-align: left;
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    margin-bottom: 25px;
+}
+
+/* the question text */
+.question p
+{
+    margin-bottom: 10px;
+    font-weight: bold;
+    font-size: 25px;
+    color: #3a3a3a;
+}
+
+/* the correct and wrong colors */
+.correct
+{
+    color: green;
+}
+
+.wrong
+{
+    color: red;
+}
+
+/* the button */
+#check-btn
+{
+    background: #ed9201;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: bold;
+    color: white;
+    border: none;
+    font-size: 20px;
+    padding: 15px 40px;
+    margin-top: 20px;    
+}
+
+#check-btn:hover
+{
+    background: #970304;
+}
+
+/* the result box */
+.result-box
+{
+    margin-top: 20px;
+}
+
+/* the progress bar */
+progress
+{
+    width: 60%;
+    height: 20px;
+}
+
+/* the popup part when check answer is clicked on */
+.popup
+{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6);
+    z-index: 999;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+
+/* the hidden state */
+.popup-content
+{
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    width: 300px;
+}
+
+/* the popup text */
+.popup-content p
+{
+    font-size: 20px;
+    font-weight: bold;
+    color: #970304;
+    margin-bottom: 20px;
+}
+
+#close-popup
+{
+    padding: 10px 20px;
+    border: none;
+    border-radius: 20px;
+    background: #ed9201;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#close-popup:hover
+{
+    background: #970304;
+}
+
+.feedback
+{
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.hidden
+{
+    display: none;
+}
+
+.question label
+{
+    display: block;
+    margin: 12px 0;
+    cursor: pointer;
+    color: #3a3a3a;
+}
+
+
+/* the order/contact section */
+.order-title
+{
+    text-align: center;
+    color: white;
+    font-size: 40px;
+    font-family: Ramabhadra-Regular;
+    margin-top: 150px;
+    margin-bottom: 20px;
+}
+
+/* the container which includes the form and others*/
+.order-container
+{
+    width: 80%;
+    max-width: 1200px;
+    background: white;
+    margin: auto;
+    padding: 40px;
+    border-radius: 20px
+}
+
+/* the form */
+#order-form
+{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* the name row */
+.row
+{
+    display: flex;
+    gap: 20px;
+}
+
+/* the input */
+.input-box
+{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+/* the input and textarea */
+#order-section input, #order-section textarea
+{
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #3a3a3a;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+/* the textarea */
+#order-section textarea
+{
+    height: 150px;
+    resize: none;
+}
+
+/* the error text */
+.error
+{
+    color: #970304;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+/* the button under the form */
+#order-btn
+{
+    background-color: #ed9201;
+    color: white;
+    border: none;
+    padding: 15px;
+    font-size: 20px;
+    border-radius: 30px;
+    cursor: pointer;
+    align-items: center;
+    transition: 0.3s;
+    width: 200px;
+    display: block;
+    margin: 10px auto;
+    font-family: Ramabhadra-Regular;
+}
+
+#order-btn:hover
+{
+    background: #970304;
+}
+
+/* the contact info */
+.contact-info
+{
+    margin-top: 20px;
+    text-align: center;
+    font-size: 14px;
+    color: #3a3a3a;
+    line-height: 1.6;
+}
+
+/* the popup */
+.popup
+{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+}
+
+/* hidden */
+.hidden
+{
+    display: none;
+}
+
+/* the popup box */
+.popup-content
+{
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    width: 300px;
+}
+
+/* popup text */
+.popup-content p
+{
+    font-size: 20px;
+    font-weight: bold;
+    color: #970304;
+    margin-bottom: 20px;
+}
+
+/* the close button */
+#close-order-popup
+{
+    padding: 10px 20px;
+    border: none;
+    border-radius: 20px;
+    background: #ed9201;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* when hovering over close order */
+#close-order-popup:hover
+{
+    background: #970304;
+}
+
+/* the labels */
+.input-box
+{
+    font-size: 20px;
+    color: #970304;
+    font-weight: bold;
+}
+
+/* the footer section */
+#footer
+{
+    padding: 40px 20px;
+    text-align: center;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    margin-top: 150px;
+}
+
+/* the social media images and text*/
+.footer-social
+{
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* each social media */
+.socialmedia
+{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 25px;
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+}
+
+/* when hovering over image or social media text */
+.socialmedia:hover
+{
+    transform: translateY(-2px);
+    opacity: 0.8;
+}
+
+/* the social media images */
+.socialmedia img
+{
+    width: 60px;
+    height: 60px;
+}
+
+/* the menu */
+.footer-nav
+{
+    display: flex;
+    flex-wrap: wrap;
+    margin-bottom: 25px;
+    gap: 12px 30px;
+    justify-content: center;
+    font-size: 25px;
+    margin-bottom: -10px;
+}
+
+/* the links */
+.footer-nav a
+{
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+    display: flex;
+    align-items: center;
+}
+
+/* when hovering over the menu */
+.footer-nav a:hover
+{
+    color: #ed9201;
+}
+
+/* the order button */
+.footer-nav .order-button
+{
+    background: #ed9201;
+    padding: 8px 20px;
+    border-radius: 30px;
+    color: white;
+    display: flex;
+    align-items: center;
+}
+
+.footer-nav .order-button:hover
+{
+    background: #970304;
+    color: white;
+}
+
+/* the footer information */
+.footer-info
+{
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: -25px;
+}
+
+
+
+
+
+
+/* the back to up bookmark */
+#up
+{
+    position: fixed;
+    bottom: 20px;
+    right: 30px;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.3s;
+}
+
+/* the image */
+#up img
+{
+    width: 150%;
+    height: 150%;
+    object-fit: contain;
+}
+
+/* when hovering over the image */
+#up:hover
+{
+    transform: scale(1.1);
+}
+
+/* the download font for title next to logo*/
+@font-face {
+    font-family: BebasNeue-Regular;
+    src: url(fonts/BebasNeue-Regu/BebasNeue-Regular.ttf);
+}
+
+/* the downloaded font for head titles */
+@font-face {
+    font-family: Ramabhadra-Regular;
+    src: url(fonts/Ramabhadra/Ramabhadra-Regular.ttf);
+}
+
+
+/* making it responsive to all sizes */
+/* tablets */
+@media (max-width: 1024px) {
+    #logo h1 
+    {
+        font-size: 35px;
+    }
+
+    #nav-menu a 
+    {
+        font-size: 35px;
+    }
+
+    #banner h2
+    {
+        font-size: 35px;
+        text-align: center;
+        transform: none;
+    }
+
+    .button-1
+    {
+        transform: none;
+        margin-top: 200px;
+        font-size: 25px;
+    }
+
+    #banner-container img:last-child
+    {
+        width: 600px;
+        left: 50%;
+        transform: translate(-50%);
+    }
+
+    .box
+    {
+        width: 45%;
+    }
+}
+
+/* mobile */
+@media (max-width: 768px)
+{
+    /* navigation gets stacked up */
+    #navigation
+    {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+
+    #nav-menu ul
+    {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    #logo h1
+    {
+        font-size: 28px;
+    }
+
+    /* the banner */
+    #banner
+    {
+        flex-direction: column;
+        justify-content: center;
+        padding: 20px;
+        height: auto;
+        text-align: center;
+    }
+
+    #banner-container img:last-child
+    {
+        width: 300px;
+        position: relative;
+        transform: none;
+        left: auto;
+    }
+
+    #banner h2
+    {
+        font-size: 25px;
+        transform: none;
+    }
+    
+    .button-1
+    {
+        font-size: 18px;
+        margin-top: 20px;
+        transform: none;
+    }
+
+    /* home section */
+    #welcome-container
+    {
+        flex-direction: column;
+        max-height: none;
+    }
+
+    #welcome-text, #restaurant-image
+    {
+        width: 100%;
+    }
+
+    /* the menu */
+    .box
+    {
+        width: 100%;
+    }
+
+    .box img
+    {
+        width: 150px;
+    }
+
+    /* about */
+    #about-text p
+    {
+        column-count: 1;
+    }
+
+    /* media */
+    .video
+    {
+        gap: 20px;
+    }
+
+    #media-section video
+    {
+        width: 100%;
+    }
+
+    .audio-box .audio-box
+    {
+        width: 100%;
+    }
+
+    /* order */
+    .row
+    {
+        flex-direction: column;
+    }
+
+    /* footer */
+    .footer-nav
+    {
+        font-size: 18px;
+        gap: 10px;
+    }
+
+    .socialmedia img 
+    {
+        width: 40px;
+        height: 40px;
+    }
+}
+
+/* for small phones */
+@media (max-width: 480px)
+{
+    #logo img 
+    {
+        width: 70px;
+    }
+
+    #logo h1
+    {
+        font-size: 22px;
+    }
+
+    #banner h2
+    {
+        font-size: 20px;
+    }
+
+    .button-1 
+    {
+        font-size: 16px;
+        padding: 10px 20px;
+    }
+
+    .quiz-container h2,
+    #menu-section h1, #about-text h2
+    {
+        font-size: 28px;
+    }
+}
